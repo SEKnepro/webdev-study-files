@@ -1,0 +1,64 @@
+.favorites {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    width: 100%;
+}
+
+.favorites__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.favorites__list_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.favorites__list {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    list-style: none;
+    max-width: 1280px;
+}
+
+.favorites__item {
+    position: relative;
+    margin: 0 16px;
+    margin-bottom: 64px;
+    width: 224px;
+    height: 336px;
+    border-radius: 16px;
+    transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.15), /* внутреннее свечение */
+                0 0 60px rgba(255, 255, 255, 0.1),  /* среднее свечение */
+                0 0 90px rgba(255, 255, 255, 0.05); /* внешнее рассеянное свечение */
+    border-radius: 12px;
+}
+
+.favorites__item:hover {
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.2),
+                0 0 80px rgba(255, 255, 255, 0.15),
+                0 0 120px rgba(255, 255, 255, 0.1);
+}
+
+.favorites__image {
+    max-width: 224px;
+    height: 336px;
+    border-radius: 16px;
+    filter: brightness(0.7);
+}
+
+@media (max-width: 1440px) {
+    .favorites__list {
+        justify-content: center;
+    }
+}

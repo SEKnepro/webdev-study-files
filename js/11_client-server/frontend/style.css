@@ -1,0 +1,95 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  background: #1b1b1b;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    /* background: #6666; */
+}
+
+.header__name {
+    margin: 0;
+    font-size: 36px;
+}
+
+.add-student {
+  margin-bottom: 30px;
+}
+
+.filter {
+  margin-bottom: 30px;
+}
+
+.table-head__date,
+.table-head__faculty,
+.table-head__fio,
+.table-head__education-time {
+  transition: background 0.2s ease-in, color 0.2s ease-in;
+}
+
+.table-head__delete {
+  width: 40px;
+  height: 40px;
+}
+
+.remove-button {
+  width: 40px;
+  background-image: url(../img/icons8-close-40.svg);
+  background-repeat: no-repeat;
+  background-position: 50% 50%;
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in;
+}
+
+td:last-child {
+  padding: 0;
+}
+
+.table-head__date,
+.table-head__fio,
+.table-head__faculty,
+.table-head__education-time {
+  cursor: pointer;
+}
+
+.table-head__date:hover,
+.table-head__fio:hover,
+.table-head__faculty:hover,
+.table-head__education-time:hover {
+  background: lightgray;
+}
+
+.table-head__date:active,
+.table-head__fio:active,
+.table-head__faculty:active,
+.table-head__education-time:active {
+  background: gray;
+  color: white;
+}
+
+.remove-button:hover,
+td:last-child:hover {
+  background-color: red;
+}
+
+.remove-button:active,
+td:last-child:active {
+  background-color: brown;
+}

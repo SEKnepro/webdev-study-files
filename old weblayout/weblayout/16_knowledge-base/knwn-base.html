@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simplebar@latest/dist/simplebar.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/knwl-base.css">
+  <title>Интерактивные элементы</title>
+</head>
+<body>
+  <div class="background">
+    <div class="interactive-el">
+      <div class="checkbox p-left">
+        <form action="#" class="checkbox__form">
+          <div class="checkbox__name-form">Категории:</div>
+          <label for="dino" class="container">
+            <input id="dino" type="checkbox" checked="checked" class="check">
+            <span class="check-names">Динозавры</span>
+          </label>
+          <label for="bear" class="container">
+            <input id="bear" type="checkbox" class="check">
+            <span class="check-names">Медведи</span>
+          </label>
+          <label for="roe" class="container">
+            <input id="roe" type="checkbox" class="check">
+            <span class="check-names">Косули</span>
+          </label>
+          <label for="fox" class="container">
+            <input id="fox" type="checkbox" class="check">
+            <span class="check-names">Лисы</span>
+          </label>
+          <label for="wolf" class="container">
+            <input id="wolf" type="checkbox" class="check">
+            <span class="check-names">Волки</span>
+          </label>
+          <label for="deermoose" class="container">
+            <input id="deermoose" type="checkbox" class="check">
+            <span class="check-names">Олени и лоси</span>
+          </label>
+        </form>
+      </div>
+      <div class="select p-left">
+        <select name="materials" class="materials__select">
+          <option value="name-select">Материал</option>
+          <option value="material1">Древесина</option>
+          <option value="material1">Металл</option>
+          <option value="material1">Камень</option>
+          <option value="material1">Пластик</option>
+          <option value="material1">Композитный</option>
+          <option value="material1">Гипс</option>
+        </select>
+      </div>
+      <script src="https://cdn.jsdelivr.net/npm/choices.js/public/assets/scripts/choices.min.js"></script>
+      <script>
+        const element = document.querySelector('.materials__select');
+        const choices = new Choices(element, {
+        });
+      </script>
+      <div id="map" class="y-map p-left"></div>
+      <script src="https://api-maps.yandex.ru/2.1/?apikey=ваш API-ключ&lang=ru_RU" type="text/javascript">
+      </script>
+      <script type="text/javascript">
+        // Функция ymaps.ready() будет вызвана, когда
+        // загрузятся все компоненты API, а также когда будет готово DOM-дерево.
+        ymaps.ready(init);
+        function init() {
+          // Создание карты.
+          var myMap = new ymaps.Map("map", {
+            // Координаты центра карты.
+            // Порядок по умолчанию: «широта, долгота».
+            // Чтобы не определять координаты центра карты вручную,
+            // воспользуйтесь инструментом Определение координат.
+            center: [48.872185, 2.354224],
+            // Уровень масштабирования. Допустимые значения:
+            // от 0 (весь мир) до 19.
+            zoom: 13
+          });
+
+          var myPlacemark = new ymaps.Placemark([48.872185, 2.354224], {}, {
+            iconLayout: 'default#image',
+            iconImageHref: 'img/mapmetka.svg',
+            iconImageSize: [30, 42],
+            iconImageOffset: [-3, -42]
+          });
+
+          // Размещение геообъекта на карте.
+          myMap.geoObjects.add(myPlacemark);
+        }
+      </script>
+      <div class="scroll__box p-left">
+        <div class="scroll__role" data-simplebar>
+          <p class="scroll__text">Сложно сказать, почему многие известные личности представлены в исключительно положительном свете. Лишь активно
+          развивающиеся страны третьего мира будут объективно рассмотрены соответствующими инстанциями. Мы вынуждены отталкиваться
+          от того, что высокотехнологичная концепция общественного уклада представляет собой интересный эксперимент проверки
+          глубокомысленных рассуждений. Имеется спорная точка зрения, гласящая примерно следующее: непосредственные участники
+          технического прогресса освещают чрезвычайно интересные особенности картины в целом, однако конкретные выводы,
+          разумеется, обнародованы. Значимость этих проблем настолько очевидна, что социально-экономическое развитие, а также
+          свежий взгляд на привычные вещи - безусловно открывает новые горизонты для первоочередных требований.</p>
+        </div>
+      </div>
+      <script src="https://cdn.jsdelivr.net/npm/simplebar@latest/dist/simplebar.min.js"></script>
+      <div class="send__form p-left">
+        <form action="#" class="real__send__form" id="form">
+          <label for="name" class="form__label fl1">
+            <input type="text" placeholder="Имя*" class="form__label__input how-name" id="name" autocomplete="off">
+          </label>
+          <label for="tel" class="form__label">
+            <input name="tel" type="tel" id="tel" placeholder="Телефон*" class="form__label__input phone">
+          </label>
+          <label for="email" class="form__label">
+            <input type="email" placeholder="E-mail*" class="form__label__input" autocomplete="off" name="email" id="email">
+          </label>
+          <button class="form__btn-order">Заказать</button>
+        </form>
+      </div>
+      <script src="js/just-validate.production.min.js"></script>
+      <script src="js/inputmask.min.js"></script>
+      <script>
+        var selector = document.querySelector("input[type='tel']");
+
+          var im = new Inputmask("+7(999) 999-99-99");
+          im.mask(selector);
+      </script>
+      <script>
+         const validation = new JustValidate(
+           '#form',
+           {
+             errorLabelCssClass: 'is-label-invalid',
+             errorLabelStyle: {
+               color: '#FF5C00',
+               position: 'top',
+             },
+             focusInvalidField: true,
+           }
+           );
+          validation
+            .addField('#name', [
+              {
+                rule: 'minLength',
+                value: 3,
+                errorMessage: 'Имя слишком короткое',
+              },
+              {
+                rule: 'maxLength',
+                value: 30,
+                errorMessage: 'Имя слишком длинное',
+              },
+              {
+                rule: 'required',
+                errorMessage: 'Вы не ввели имя',
+              }
+            ])
+            .addField('#email', [
+              {
+                rule: 'required',
+                errorMessage: 'Вы не ввели e-mail',
+              },
+              {
+                rule: 'email',
+                errorMessage: 'Вы не ввели e-mail',
+              },
+            ])
+            .addField('#tel', [
+              {
+                rule: 'required',
+                errorMessage: 'Вы не ввели телефон',
+              },
+              {
+                rule: 'number',
+                value: '10',
+                errorMessage: 'Введите полный номер',
+              }
+            ])
+      </script>
+      <div class="tooltip__container p-left">
+        <div class="hzchenapisat tooltip__span">Следует отметить, что <br>социально-экономическое развитие способствует повышению качества переосмысления
+        внешнеэкономических политик.
+        <span>
+          <button class="info-icon">
+            <svg width="16" height="16" viewbox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16ZM8 3C7.33333 3 7 3.31919 7 3.95758C7 4.60026 7.33333 4.92159 8 4.92159C8.33333 4.92159 8.58233 4.83805 8.74699 4.67095C8.91566 4.49957 9 4.26178 9 3.95758C9 3.31919 8.66667 3 8 3ZM7.07831 13H8.91566V5.81491H7.07831V13Z"
+                fill="#BCBCBC" />
+            </svg>
+          </button>
+        </span>
+        </div>
+      </div>
+      <script src="https://unpkg.com/@popperjs/core@2"></script>
+      <script src="https://unpkg.com/tippy.js@6"></script>
+      <script>
+        tippy('.info-icon', {
+            content: "Глава 2, страница 176",
+            trigger: 'click',
+          });
+      </script>
+    </div>
+  </div>
+  <script src="./js/index.js"></script>
+</body>
+</html>

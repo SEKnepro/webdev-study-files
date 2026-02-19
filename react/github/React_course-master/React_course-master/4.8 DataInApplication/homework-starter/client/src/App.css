@@ -1,0 +1,6 @@
+.app {
+  min-height: 100vh;
+  background: url("./assets/note.svg") space;
+  background-size: 24px;
+  color: var(--text-primary);
+}

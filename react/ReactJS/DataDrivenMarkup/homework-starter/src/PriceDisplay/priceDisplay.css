@@ -1,0 +1,21 @@
+.price-container {
+  display: flex;
+  align-items: start;
+  margin-bottom: 5px;
+}
+
+.old-price {
+  font-size: 12px;
+  text-decoration: line-through;
+  color: #6c757d;
+}
+
+.new-price {
+  margin-right: 8px;
+  color: #28a745;
+  font-weight: bold;
+}
+
+.current-price {
+  font-weight: bold;
+}

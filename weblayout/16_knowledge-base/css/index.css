@@ -1,0 +1,355 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap');
+
+body {
+    width: auto;
+    font-family: 'Open Sans';
+}
+
+[class*="ground-pane"] {
+    filter: grayscale(1);
+}
+
+/* custom-colors */
+:root {
+    --color-background: #424242;
+    --color-background-form: #000000;
+    --color-orange: #FF5C00;
+    --color-white: #FFFFFF;
+}
+/* work place */
+.interactive-el {
+    display: flex;
+}
+
+.p-left {
+    margin-left: 58px;
+}
+
+.background {
+    width: 2678px;
+    height: 640px;
+    background-color: var(--color-background);
+}
+
+.interactive-el {
+    padding-top: 50px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.checkbox {
+    width: 176px;
+    height: 309px;
+    border-radius: 10px;
+    background-color: var(--color-white);
+}
+
+.checkbox__form {
+    padding-left: 30px;
+}
+
+.checkbox__name-form {
+    margin-top: 21px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.check {
+    display: flex;
+    position: absolute;
+    align-items: center;
+    width: 15px;
+    height: 15px;
+    opacity: 0;
+}
+
+.check-names {
+    display: inline-flex;
+    font-size: 16px;
+}
+
+.check-names::before {
+    content: '';
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin-right: 10px;
+    border: 1px solid #999999;
+    cursor: pointer;
+    border-radius: 3px;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.check:checked+.check-names::before {
+  background-image: url(../img/Rectangle\ 99.svg);
+  border: 1px solid #CCB26E;
+}
+
+.container {
+    display: block;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.choices[data-type*=select-one] .choices__inner {
+    padding-bottom: 0;
+}
+
+.choices__list--single {
+    padding: 12px 15px;
+}
+
+.choices[data-type*=select-one]::after {
+    position: absolute;
+    width: 16px;
+    height: 8px;
+    top: 20px;
+    right: 8px;
+    background-image: url(../img/select.svg);
+    background-repeat: no-repeat;
+    border: none;
+}
+
+.choices[data-type*=select-one].is-open::after {
+    background-image: url(../img/selectopen.svg);
+    top: 24px;
+}
+
+.is-open .choices__inner {
+    border-radius: 10px;
+}
+
+.is-focused .choices__inner,
+.is-open .choices__inner {
+    border-color: #CCB26E;
+}
+
+.choices[data-type*=select-one] .choices__input {
+    display: none;
+}
+
+.choices__list--dropdown .choices__item--selectable,
+.choices__list[aria-expanded] .choices__item--selectable {
+    padding-right: 10px;
+}
+
+.choices__input,
+.choices__input--cloned {
+    display: none;
+}
+
+.choices__list--dropdown[data-id="5"] .choices__item[data-id="5"],
+.choices__list[aria-expanded] .choices__item[data-id="5"] {
+    display: none;
+}
+
+.choices__list--dropdown,
+.choices__list[aria-expanded] {
+    max-width: 175px;
+    border: none;
+    position: initial;
+    margin-top: -7px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.choices__list--dropdown .choices__list,
+.choices__list[aria-expanded] .choices__list {
+    position: initial;
+}
+
+.is-open .choices__list--dropdown,
+.is-open .choices__list[aria-expanded] {
+    border: 1px solid;
+    border-color: #CCB26E;
+}
+
+.choices__list--dropdown .choices__item,
+.choices__list[aria-expanded] .choices__item {
+    position: initial;
+    padding: 10px;
+    padding-left: 15px;
+}
+
+.choices__list--dropdown .choices__item,
+.choices__list[aria-expanded] .choices__item[data-id="1"] {
+    padding-top: 16px;
+}
+
+.choices__list--dropdown .choices__item--selectable.is-highlighted::after,
+.choices__list[aria-expanded] .choices__item--selectable.is-highlighted::after {
+    opacity: 0;
+}
+
+.choices__inner {
+    width: 176px;
+    padding: 0;
+    border-radius: 10px;
+    min-height: 39px;
+}
+
+.is-focused .choices__inner,
+.is-open .choices__inner {
+    border: none;
+    outline: 1px solid #CCB26E;
+}
+
+.y-map {
+    width: 460px;
+    height: 460px;
+}
+
+.scroll__box {
+    width: 399px;
+    height: 310px;
+    background-color: var(--color-white);
+}
+
+.scroll__role {
+    height: 100%;
+    padding-left: 30px;
+}
+
+.simplebar-track,
+.simplebar-vertical {
+    margin-right: 4px;
+}
+
+.simplebar-scrollbar:before,
+.simplebar-scrollbar.simplebar-visible:before {
+    background: #CCB26E;
+    opacity: 1;
+}
+
+.scroll__text {
+    padding-right: 18px;
+    font-size: 14px;
+    line-height: 23.8px;
+}
+
+.send__form {
+    width: 440px;
+    height: 410px;
+    background-color: var(--color-background-form);
+    border-radius: 10px;
+}
+
+.real__send__form {
+    display: inline-block;
+    width: 440px;
+    margin-left: 30px;
+}
+
+.form__label__span {
+    display: inline-block;
+    color: var(--color-orange);
+    margin-left: 20px;
+    margin-top: 14px;
+    margin-bottom: 5px;
+    font-size: 12px;
+}
+.form__label {
+    display: flex;
+    flex-direction: column-reverse;
+    height: 81px;
+    padding-top: 14px;
+}
+
+.fl1 {
+    padding-top: 20px;
+}
+
+.form__label__input {
+    width: 360px;
+    height: 60px;
+    border-radius: 10px;
+    border: none;
+    color: #999999;
+    padding-left: 20px;
+}
+
+.is-invalid,
+.just-validate-error-field {
+    outline: 1px solid var(--color-orange);
+}
+
+.is-label-invalid,
+.just-validate-error-label {
+    margin-left: 20px;
+    margin-bottom: 5px;
+    font-size: 12px;
+}
+
+.form__btn-order {
+    width: 192px;
+    height: 60px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    color: var(--color-white);
+    background: var(--color-orange);
+}
+
+.tooltip__container {
+    width: 375px;
+    height: 160px;
+    background: var(--color-white);
+}
+
+.hzchenapisat {
+    display: block;
+    width: 268px;
+    margin-left: 29px;
+    margin-top: 20px;
+}
+
+.tooltip__span {
+    font-size: 14px;
+    line-height: 23.8px;
+}
+
+.info {
+    padding-top: 7px;
+    padding-left: 15px;
+    font-size: 12px;
+    color: var(--color-white);
+}
+
+.tippy-box {
+    background-color: #666666;
+    border: none;
+    border-radius: 0;
+}
+
+.tippy-content {
+    font-weight: 600;
+    font-size: 12px;
+    padding: 7px 15px;
+}
+
+.tippy-arrow::before {
+    color: #666666;
+}
+
+.info-icon {
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+.info-icon:active path,
+.info-icon:hover path,
+.info-icon:focus path {
+  fill: #CCB26E;
+}
+.active {
+    fill: #CCB26E;
+}
+

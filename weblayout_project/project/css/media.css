@@ -1,0 +1,2043 @@
+@media (max-width:1280px) {
+  .container {
+    max-width: 1253px;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin: 0 auto;
+  }
+
+  .header__container {
+    flex-wrap: wrap;
+  }
+
+  .header__container--nw {
+    flex-wrap: nowrap;
+  }
+
+  .header__top {
+    height: auto;
+  }
+
+  .header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 60px;
+    opacity: .5;
+    background-color: var(--shade-gray);
+  }
+
+  .header__left {
+    z-index: 1;
+    padding-top: 23px;
+    padding-bottom: 23px;
+  }
+
+  .header__logo {
+    width: 112px;
+  }
+
+  .header__right {
+    padding-top: 35px;
+    padding-bottom: 21px;
+    margin-left: 0;
+  }
+
+  .header__top-nav {
+    margin-right: 24px;
+  }
+
+  .top-list__link {
+    margin-left: -10px;
+  }
+
+  .header__login-btn {
+    padding: 8px 31.5px;
+  }
+
+  .header__bottom-nav {
+    width: 100%;
+    margin-right: 28px
+  }
+
+  .header__bottom-list {
+    justify-content: space-between;
+  }
+
+  .bottom-list__item {
+    margin-right: 0;
+  }
+
+  .header__live-streams {
+    margin-right: 0;
+  }
+
+  .header__live-block {
+    max-width: 150px;
+    padding-left: 11px;
+  }
+
+  .header__btn-before,
+  .header__btn-now {
+    margin-right: 11px;
+  }
+
+  .header__time-program {
+    margin-bottom: 2px;
+  }
+
+  .header__age {
+    display: none;
+  }
+
+  .hero__container {
+    padding-top: 88px;
+    padding-bottom: 90px;
+  }
+
+  .hero__content {
+    padding: 0;
+    background-image: url("../img/microphone-hero-tab.png");
+    background-position: right -6px;
+  }
+
+  .hero__name {
+    margin-bottom: 9px;
+  }
+
+  .hero__text {
+    max-width: 539px;
+    margin-bottom: 20px;
+  }
+
+  .hero__btn {
+    padding: 25px 54px;
+  }
+
+  .podcasts__container {
+    padding-bottom: 91px;
+  }
+
+  .podcasts__name {
+    margin-bottom: 24px;
+  }
+
+  .podcasts-list__item {
+    width: calc(50% - 15px);
+  }
+
+  .podcasts-list__pic {
+    max-width: 113px;
+  }
+
+  .podcasts-list__info {
+    padding-right: 31px;
+    padding-left: 31px;
+  }
+
+  .podcasts-list__subtitles {
+    width: 52px;
+  }
+
+  .podcasts-list__text {
+    padding-bottom: 23px;
+  }
+
+  .podcasts-list__time {
+    margin-bottom: 8px;
+  }
+
+  .podcasts-list__stats {
+    padding-top: 8px;
+    padding-bottom: 4px;
+    padding-left: 30px;
+  }
+
+  .stats__subtitles {
+    padding-left: 18px;
+  }
+
+  .podcasts__btn-more {
+    padding: 23px 53px;
+  }
+
+  .broadcasts__container {
+    padding-top: 92px;
+    padding-bottom: 94px;
+  }
+
+  .broadcasts__menu-name {
+    margin-bottom: 6px;
+  }
+
+  .broadcasts__menu {
+    margin-right: 29px;
+  }
+
+  .choices__list--single {
+    padding-left: 4px;
+    padding-top: 2px;
+  }
+
+  .broadcasts__content {
+    padding-top: 16px;
+  }
+
+  .broadcasts-list__item {
+    width: calc(50% - 15px);
+    max-width: 100%;
+  }
+
+  .broadcasts-list__img {
+    width: 100%;
+  }
+
+  .broadcasts-list__info-card {
+    padding-top: 20px;
+    padding-bottom: 18px;
+    padding-left: 15px;
+  }
+
+  .broadcasts-list__name {
+    margin-bottom: 3px;
+  }
+
+  .ds {
+    display: none;
+  }
+
+  .tb {
+    display: flex;
+  }
+
+  .mb {
+    display: none;
+  }
+
+  .guests__container {
+    padding-top: 92px;
+    padding-bottom: 95px;
+  }
+
+  .guests__name {
+    margin-bottom: 12px;
+  }
+
+  .guests__subtitles {
+    padding-left: 1px;
+    margin-bottom: 11px;
+  }
+
+  .guests__text {
+    max-width: 575px;
+  }
+
+  .guests-list__name {
+    padding-top: 12px;
+  }
+
+  .tabs-list__item {
+    margin-right: 1px;
+  }
+
+  .tabs-list__item:last-child {
+    margin-right: 0;
+  }
+
+  .tabs-list__btn:not(:last-child) {
+    margin-bottom: 16px;
+    line-height: 16px;
+  }
+
+  .ui-accordion .ui-accordion-header {
+    padding-top: 23px;
+    padding-right: 0;
+  }
+
+  .ui-accordion .ui-accordion-content {
+    padding-top: 31px;
+    padding-right: 0;
+    padding-bottom: 27px;
+  }
+
+  .guests-list__btn-img {
+    width: 47px;
+  }
+
+  .guests__card-img {
+    padding-top: 1px;
+    margin-bottom: 8px;
+  }
+
+  .guests__card-btn {
+    padding: 9px 18.5px;
+  }
+
+  .guests__tabs-list {
+    justify-content: space-between;
+  }
+
+  .card-list {
+    padding-left: 2px;
+  }
+
+  .guests__card-text {
+    line-height: 182%;
+    margin-bottom: 28px;
+  }
+
+  .playlists__container {
+    padding-top: 95px;
+    padding-bottom: 94px;
+  }
+
+  .playlists__select {
+    max-width: 496px;
+    margin-bottom: 6px;
+  }
+
+  .playlists__select-info {
+    margin-bottom: 10px;
+  }
+
+  .playlists__active-block {
+    display: block;
+    margin-bottom: 42px
+  }
+
+  .playlists__select-block {
+    margin-bottom: 24px;
+  }
+
+  .playlists__select-form {
+    flex-wrap: wrap;
+    height: 171px;
+  }
+
+  .select-form__label {
+    margin-right: 35px;
+  }
+
+  .select-form__label:nth-child(4n) {
+    margin-bottom: 0;
+  }
+
+  .select-form__name-genre {
+    padding-left: 40px;
+  }
+
+  .select-form__name-genre::before {
+    left: 0;
+    top: -14%;
+  }
+
+  .select-form__name-genre::after {
+    left: 11px;
+  }
+
+  .plyst-dsktp {
+    display: none;
+  }
+
+  .plyst-mb {
+    display: block;
+    padding-top: 38px;
+  }
+
+  .playlists__content {
+    max-width: 1200px;
+    padding-top: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .playlists-list__item {
+    display: flex;
+    flex-direction: row;
+    max-width: none;
+    width: calc(100%/3 - 20px);
+  }
+
+  .playlists-list__icon {
+    right: auto;
+  }
+
+  .playlists-list__item svg {
+    left: 15%;
+  }
+
+  .playlists-list__img {
+    width: 112px;
+  }
+
+  .playlists-list__pic::before {
+    width: 45.8%;
+    max-width: 112px;
+    height: 112px;
+  }
+
+  .playlists-list__info {
+    width: 100%;
+    min-width: 143px;
+    padding-top: 39px;
+    padding-left: 9px;
+    padding-right: 8px;
+  }
+
+  .playlists-list__name {
+    margin-bottom: 4px;
+  }
+
+  .playlists__text-subtitles {
+    margin-bottom: 7px;
+  }
+
+  .sellbanner__container {
+    padding-top: 95px;
+    padding-bottom: 94px;
+  }
+
+  .sellbanner__radio {
+    align-self: center;
+    padding-top: 6px;
+    margin-right: 32px;
+  }
+
+  .sellbanner__info {
+    max-width: 395px;
+    padding-top: 0;
+  }
+
+  .sellbanner__pic {
+    padding-left: 1px;
+  }
+
+  .sellbanner__name {
+    margin-bottom: 20px;
+    background-image: url("../img/wave-sellbanner-tab.png");
+  }
+
+  .sellbanner__text:nth-child(3n) {
+    margin-bottom: 29px;
+  }
+
+  .about-us__container {
+    padding-top: 95px;
+    padding-bottom: 91px;
+  }
+
+  .about-us__name {
+    margin-bottom: 12px;
+  }
+
+  .about-us__info {
+    background-image: url("../img/backgound-about-tab.png");
+    background-size: auto;
+  }
+
+  .swiper-button-prev {
+    top: 38.3%;
+    left: -65px;
+  }
+
+  .swiper-button-next {
+    top: 38.3%;
+    right: -65px;
+  }
+
+  .about-us__swiper-cards {
+    margin-bottom: 37px;
+  }
+
+  .about-us__slide-name {
+    margin-bottom: 7px;
+  }
+
+  .about-us__subtitles {
+    max-width: 560px;
+    margin-bottom: 6px;
+    line-height: 31px;
+  }
+
+  .about-us__text {
+    max-width: 539px;
+  }
+
+  .about-us__form-textarea {
+    max-width: 824px;
+    margin-bottom: 25px;
+  }
+
+  .about-us__form-btn {
+    padding: 23.5px 54px;
+    margin-bottom: 31px;
+    line-height: 20px;
+  }
+
+  .about-us__form-able {
+    padding-left: 22px;
+  }
+
+  .about-us__form-info {
+    max-width: 397px;
+  }
+
+  .about-us__input-wrap {
+    margin-bottom: 32px;
+  }
+
+  .footer__container {
+    max-width: 823px;
+    padding-top: 92px;
+    padding-bottom: 92px;
+  }
+
+  .footer__first {
+    padding-top: 1px;
+    margin-left: -1px
+  }
+
+  .footer__logo {
+    margin-bottom: 15px;
+  }
+
+  .footer__second-list {
+    max-height: 122px;
+  }
+
+  .f-second-list__item {
+    margin-bottom: 18px;
+  }
+
+  .footer__copyright {
+    background-image: url("../img/wave-footer-1024.png");
+  }
+}
+
+@media (max-width:1023.89px) {
+  .container {
+    padding-left: 114px;
+    padding-right: 114px;
+  }
+
+  .header__right-burger {
+    display: block;
+  }
+
+  .header__top-nav {
+    position: absolute;
+    top: 59px;
+    left: 0;
+    z-index: 1;
+    display: block;
+    padding-top: 106px;
+    padding-left: 114px;
+    height: 400px;
+    max-width: 1023px;
+    background: var(--shade-gray);
+    background-image: url("../img/backgroun-menu.png");
+    background-repeat: no-repeat;
+    background-position: 78%;
+    transform: translateX(-150%);
+    transition: transform .3s ease-in-out;
+  }
+
+  .header__nav__active {
+    transform: translateX(0px);
+  }
+
+  .right__block-burger_active {
+    z-index: 2;
+  }
+
+  .header__top-list {
+    display: block;
+    columns: 2;
+    max-width: 270px;
+    padding-top: 0;
+  }
+
+  .top-list__item {
+    margin-bottom: 61px;
+  }
+
+  .header__bottom-nav {
+    display: inline-flex;
+    max-width: 764px;
+    margin-right: 17px;
+  }
+
+  .header__bottom-list {
+    width: 100%;
+  }
+
+  .tb-mb {
+    display: block;
+  }
+
+  .f1 {
+    padding-top: 7px;
+  }
+
+  .header__btn-before {
+    margin-right: 2px;
+    margin-left: 0;
+  }
+
+  .header__live-streams {
+    display: none;
+  }
+
+  .hero__container {
+    padding-bottom: 90px;
+  }
+
+  .hero__content {
+    background-image: none;
+  }
+
+  .podcasts__container {
+    padding-bottom: 93px;
+  }
+
+  .podcasts-list__item {
+    width: 100%;
+    max-width: 794px;
+  }
+
+  .podcasts-list__subtitles {
+    width: 51px;
+  }
+
+  .podcasts-list__info {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .podcasts-list__item__card {
+    max-width: 540px;
+  }
+
+  .podcasts-list__stats {
+    padding-left: 29px;
+  }
+
+  .broadcasts__container {
+    position: relative;
+    padding-bottom: 30px;
+  }
+
+  .broadcasts__name-select {
+    margin-bottom: 7px;
+  }
+
+  .broadcasts__menu {
+    margin-bottom: 47px;
+  }
+
+  .broadcasts__item {
+    margin-bottom: 0;
+  }
+
+  .archive-desktop {
+    display: none;
+  }
+
+  .archive-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 1px;
+  }
+
+  .broadcasts__content {
+    padding-top: 0;
+  }
+
+  .broadcasts-list__img {
+    width: 100%;
+  }
+
+  .broadcasts__container::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 156px;
+    width: 100%;
+    border-top: 1px solid var(--color-gray);
+  }
+
+  .broadcasts__top-block {
+    display: block;
+    padding-bottom: 60px;
+    margin-bottom: 30px;
+  }
+
+  .broadcasts__archive-content {
+    padding-top: 0;
+    padding-left: 90px;
+    background-image: url("../img/microphone-broadcasts-768.jpg");
+  }
+
+  .broadcasts__archive-btn {
+    margin-top: 0;
+    margin-bottom: 8px;
+  }
+
+  .broadcasts__archive-text {
+    max-width: 255px;
+  }
+
+  .guests__container {
+    padding-top: 92px;
+    padding-bottom: 94px;
+  }
+
+  .guests__accordion {
+    display: block;
+  }
+
+  .guests__list {
+    margin-right: 0;
+    margin-bottom: 51px;
+  }
+
+  .ui-accordion .ui-accordion-content {
+    padding-left: 1px;
+    padding-top: 31px;
+  }
+
+  .guests__card-img {
+    width: 100%;
+    padding-top: 0;
+    margin-bottom: 9px;
+  }
+
+  .tabs-list__item {
+    margin-right: 1px;
+  }
+
+  .tabs-list__btn:not(:last-child) {
+    margin-bottom: 30px;
+  }
+
+  .guests__card-text {
+    max-width: 398px;
+  }
+
+  .playlists__container {
+    padding-bottom: 94px;
+  }
+
+  .playlists__select {
+    margin-bottom: 11px;
+  }
+
+  .playlists__select-block {
+    margin-bottom: 50px;
+  }
+
+  .playlists__select-form {
+    height: 207px;
+  }
+
+  .select-form__name-genre {
+    padding-left: 40px;
+  }
+
+  .select-form__name-genre::before {
+    top: -15%;
+    left: 0;
+  }
+
+  .select-form__name-genre::after {
+    left: 12px;
+    top: 44%;
+  }
+
+  .select-form__label:not(:last-child) {
+    margin-bottom: 33px;
+  }
+
+  .select-form__label:nth-child(4n) {
+    margin-bottom: 0;
+  }
+
+  .playlists__active-block {
+    margin-bottom: 42px;
+  }
+
+  .playlists-list__item {
+    width: calc(50% - 15px);
+  }
+
+  .playlists-list__info {
+    width: 100%;
+    min-width: 143px;
+  }
+
+  .plyst-mb {
+    padding-top: 38px;
+  }
+
+  .sellbanner__container {
+    display: block;
+    padding-top: 54px;
+    padding-bottom: 94px;
+  }
+
+  .sellbanner__pic {
+    margin-bottom: 50px;
+  }
+
+  .sellbanner__radio {
+    padding-top: 0;
+    margin-bottom: 46px;
+    margin-right: 0;
+  }
+
+  .sellbanner__info {
+    max-width: 596px;
+  }
+
+  .sellbanner__name {
+    max-width: 395px;
+    padding-bottom: 0;
+    margin-bottom: 48px;
+    background-image: none;
+  }
+
+  .sellbanner__info::before {
+    content: "";
+    position: absolute;
+    max-width: 540px;
+    margin-top: 113px;
+    width: 100%;
+    height: 12px;
+    background-image: url("../img/wave-sellbanner-768.png");
+    background-repeat: no-repeat;
+  }
+
+  .sellbanner__text {
+    max-width: 596px;
+    margin-bottom: 12px;
+  }
+
+  .sellbanner__btn {
+    padding: 23px 12px;
+  }
+
+  .about-us__container {
+    padding-top: 95px;
+    padding-bottom: 89px;
+  }
+
+  .about-us__info {
+    padding-bottom: 134px;
+    margin-bottom: 37px;
+    background-image: none;
+  }
+
+  .about-us__info::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    height: 112px;
+    width: 654px;
+    margin-top: 27px;
+    background-image: url("../img/backgound-about-768.png");
+    background-repeat: no-repeat;
+  }
+
+  .about-us__subtitles {
+    width: 560px;
+    line-height: 31px;
+  }
+
+  .about-us__form-info {
+    max-width: 900px;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    top: 35.7%;
+  }
+
+  .about-us__swiper-cards {
+    margin-bottom: 30px;
+  }
+
+  .about-slide__pic {
+    margin-bottom: 31px;
+  }
+
+  .about-us__form-textarea {
+    padding-top: 28px;
+  }
+
+  .about-us__form-info:not(:last-child) {
+    margin-bottom: 30px;
+  }
+
+  .about-us__form-btn {
+    padding: 23px 54px;
+    margin-bottom: 33px;
+  }
+
+  .footer__container {
+    display: block;
+    padding-top: 93px;
+    padding-bottom: 78px;
+  }
+
+  .footer__first {
+    display: block;
+    margin-bottom: 74px;
+    text-align: center;
+  }
+
+  .footer__logo {
+    display: block;
+    margin-bottom: 15px;
+  }
+
+  .footer__first-list {
+    display: flex;
+    margin: 0 auto;
+    max-width: 150px;
+    justify-content: space-between;
+  }
+
+  .f-first-list__icon {
+    margin-right: 0;
+  }
+
+  .f-first-list__svg-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .footer__second {
+    max-width: 540px;
+    margin: 0 auto;
+  }
+
+  .f-second-list__link {
+    margin-bottom: 28px;
+  }
+
+  .footer__copyright {
+    padding-top: 21px;
+    background-image: url("../img/wave-footer-768.png");
+  }
+
+  /* hover off */
+
+  .header__search-btn:hover path,
+  .search-form__btn:hover path {
+    stroke: var(--color-purple);
+  }
+
+  .header__login-btn:hover {
+    background: transparent;
+    color: var(--color-black);
+  }
+
+  .header__btn-before:hover path,
+  .header__btn-now:hover path {
+    fill: var(--color-gray);
+  }
+
+  .top-list__link:hover,
+  .bottom-list__link:hover {
+    color: var(--color-black);
+  }
+
+  .hero__btn:hover {
+    background: var(--color-purple);
+  }
+
+  .podcasts-list__play-btn:hover path {
+    fill: var(--color-gray);
+  }
+
+  .podcasts-list__play-btn:hover circle {
+    stroke: var(--color-gray);
+  }
+
+  .podcasts__btn-more:hover {
+    color: var(--color-purple);
+    background: transparent;
+  }
+
+  .choices:hover .choices__inner {
+    background-color: var(--light-color);
+    border-color: var(--shade-gray);
+  }
+
+  .choices__item:hover {
+    background-color: var(--light-color);
+    transition: background-color .3s ease-in-out;
+  }
+
+  .choices__list--dropdown .choices__item--selectable.is-highlighted:hover {
+    background-color: var(--color-white);
+    color: var(--color-gray);
+  }
+
+  .broadcasts-list__item:hover .broadcasts-list__pic {
+    opacity: 1;
+  }
+
+  .broadcasts-list__item:hover .broadcasts-list__link {
+    padding-right: 28px;
+    background-image: url("../img/arrow-broadcasts.svg");
+    color: var(--color-black);
+  }
+
+  .broadcasts__archive-btn:hover {
+    color: var(--color-black);
+    background: var(--color-white);
+  }
+
+  .guests-list__header:hover .guests-list__name,
+  .guests-list__header:hover circle,
+  .guests-list__header:hover path {
+    color: var(--color-white);
+    stroke: var(--color-gray);
+  }
+
+  .card-list__link:hover path {
+    fill: var(--color-gray);
+  }
+
+  .guests__card-btn:hover {
+    color: var(--color-purple-light);
+    background: transparent;
+  }
+
+  .select-form__name-genre:hover::before {
+    border-color: var(--color-gray);
+  }
+
+  .playlists-list__item:hover .playlists-list__info {
+    color: var(--color-black);
+    background: transparent;
+    border-color: var(--color-gray);
+  }
+
+  .playlists-list__item:hover .playlists-list__subtitles {
+    color: var(--color-gray);
+  }
+
+  .playlists-list__item:hover .playlists-list__pic::before {
+    opacity: 0;
+  }
+
+  .playlists-list__item:hover svg {
+    opacity: 0;
+  }
+
+  .sellbanner__btn:hover,
+  .sellbanner__btn:hover path:first-child {
+    color: var(--promo-color);
+    fill: var(--promo-color);
+    background: transparent;
+  }
+
+  .sellbanner__btn:hover path:last-child {
+    fill: var(--color-black);
+  }
+
+  .about-us__form-textarea:hover,
+  .about-us__form-name:hover,
+  .about-us__form__email__area:hover {
+    background: transparent;
+  }
+
+  .about-us__form-btn:hover {
+    outline: 2px solid var(--color-purple);
+    background: var(--color-purple);
+  }
+
+  .footer__second-list {
+    justify-content: space-between;
+    column-gap: 156px;
+  }
+
+  .f-second-list__item {
+    margin-bottom: 28px;
+  }
+
+  .f-first-list__icon:hover path {
+    fill: var(--shade-gray);
+  }
+
+  .f-second-list__link:hover {
+    color: var(--color-white);
+  }
+
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .podcasts__container,
+  .guests__container,
+  .playlists__container,
+  .sellbanner__container,
+  .about-us__container {
+    padding-top: 54px;
+    padding-bottom: 53px;
+  }
+
+  .name {
+    font-size: 24px;
+  }
+
+  .about-us__info::after,
+  .swiper-button-prev,
+  .swiper-button-next {
+    display: none;
+  }
+
+  .header::before {
+    height: 54px;
+  }
+
+  .header__left {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding-top: 28px;
+    padding-bottom: 9px;
+    margin-right: 0;
+  }
+
+  .header__logo {
+    width: 87px;
+  }
+
+  .podcasts-list__item__card {
+    display: block;
+  }
+
+  .header__nav__active {
+    top: 54px;
+    display: block;
+    height: 225px;
+    padding-top: 59px;
+    padding-left: 32px;
+    background-image: none;
+  }
+
+  .header__top-list {
+    max-width: 270px;
+  }
+
+  .top-list__item {
+    margin-bottom: 37px;
+  }
+
+  .top-list__item:nth-child(4n) {
+    padding-top: 30px;
+  }
+
+  .header__right {
+    padding-top: 30px;
+    padding-bottom: 13px;
+  }
+
+  .header__bottom {
+    height: 45px;
+    transition: background .3s ease-in-out;
+  }
+
+  .header__bottom-nav {
+    position: absolute;
+    top: 278px;
+    left: 0;
+    height: 168px;
+    padding-top: 29px;
+    padding-left: 32px;
+    padding-right: 18px;
+    background: var(--color-white);
+    transform: translateX(-150%);
+    transition: transform .3s ease-in-out;
+  }
+
+  .header__b-nav__active {
+    transform: translateX(0px);
+  }
+
+  .tb-mb {
+    display: none;
+  }
+
+  .header__bottom-list {
+    display: block;
+    columns: 2;
+  }
+
+  .bottom-list__item {
+    margin-bottom: 28px;
+  }
+
+  .header__login-btn {
+    position: absolute;
+    top: 9px;
+    right: 32px;
+    padding: 6.2px 23px;
+  }
+
+  .header__btns {
+    width: 24px;
+    height: 24px;
+  }
+
+  .header__search-btn {
+    margin-right: 0;
+    margin-left: 0;
+    padding-top: 0;
+  }
+
+  .search-form__input {
+    width: auto;
+    min-width: 180px;
+  }
+
+  .f1 {
+    height: 24px;
+    padding-top: 0;
+    margin-right: 0;
+    overflow: visible;
+  }
+
+  .header__bottom--active {
+    background: rgba(230, 232, 236, 0.4);
+  }
+
+  .header__bottom-btn {
+    display: inline-flex;
+    margin: 0 auto;
+    font-weight: 600;
+    color: var(--color-purple);
+  }
+
+  .header__bottom-btn svg {
+    margin-top: 2px;
+    margin-right: 6px;
+    transition: transform .3s ease-in-out;
+  }
+
+  .header__bottom-btn:active svg {
+    transform: rotate(-45deg);
+  }
+
+  .header__bottom-btn--active svg {
+    transform: rotate(-45deg);
+  }
+
+  .header__live-streams {
+    position: absolute;
+    left: 0;
+    top: 160px;
+    display: flex;
+    width: 100%;
+    height: 73px;
+    margin: 0;
+    background: var(--color-white);
+    transform: translateX(-150%);
+    transition: transform .3s ease-in-out;
+  }
+
+  .active__header-bottom {
+    transform: translateX(0px);
+  }
+
+  .header__live-block {
+    display: block;
+    padding-left: 35px;
+    height: 60px;
+    border-left: 0;
+    border-right: 0;
+  }
+
+  .header__live-block:first-child {
+    padding-left: 32px;
+    padding-right: 0;
+    border-right: 1px solid var(--color-gray);
+  }
+
+  .header__btn-before,
+  .header__btn-now {
+    padding-left: 2px;
+  }
+
+  .header__live-text-block {
+    min-width: 107px;
+    margin-left: 0;
+    padding-top: 3px;
+  }
+
+  .header__time-program {
+    font-size: 10px;
+  }
+
+  .header__name-program {
+    font-size: 14px;
+  }
+
+  .hero__container {
+    padding-top: 39px;
+    padding-bottom: 40px;
+  }
+
+  .hero__name {
+    font-size: 32px;
+    margin-bottom: 4px;
+  }
+
+  .hero__text {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .hero__btn {
+    padding: 17px 45px;
+    font-size: 16px;
+    line-height: 16px;
+  }
+
+  .hide-mb {
+    display: none;
+  }
+
+  .podcasts__name {
+    margin-bottom: 17px;
+  }
+
+  .podcasts__list {
+    gap: 31px;
+    margin-bottom: 31px;
+  }
+
+  .podcasts-list__item {
+    flex-direction: column;
+  }
+
+  .podcasts-list__pic {
+    max-width: none;
+    width: 100%;
+    height: 100%;
+  }
+
+  .podcasts-list__subtitles {
+    top: 0;
+  }
+
+  .podcasts-list__content {
+    width: 100%;
+  }
+
+  .podcasts-list__info {
+    padding-left: 16px;
+    padding-right: 0;
+  }
+
+  .podcasts-list__text {
+    padding-top: 16px;
+    padding-bottom: 15px;
+  }
+
+  .podcasts-list__time {
+    margin-bottom: 7px;
+  }
+
+  .podcasts-list__name-podcast {
+    margin-bottom: 3px;
+    line-height: 19px;
+    font-size: 16px;
+  }
+
+  .podcasts-list__author {
+    font-size: 12px;
+    line-height: 13px
+  }
+
+  .podcasts-list__stats {
+    padding-top: 7px;
+    padding-left: 33px;
+    padding-bottom: 5px;
+  }
+
+  .stats__stats-info {
+    display: inline-flex;
+  }
+
+  .stats__subtitles {
+    font-size: 12px;
+  }
+
+  .podcasts-list__play {
+    padding-right: 16.25px;
+  }
+
+  .podcasts-list__play-btn {
+    height: 47px;
+  }
+
+  .podcasts-list__btn-svg {
+    width: 35px;
+  }
+
+  .podcasts-list__play-btn path {
+    fill: var(--color-purple);
+  }
+
+  .podcasts-list__play-btn circle {
+    stroke: var(--color-purple);
+  }
+
+  .hide--active {
+    display: flex;
+  }
+
+  .podcasts__btn-more {
+    padding: 13px 28px;
+    font-size: 16px;
+  }
+
+  .broadcasts__container {
+    padding-top: 54px;
+    padding-bottom: 30px;
+  }
+
+  .broadcasts__top-block {
+    padding-bottom: 30px;
+  }
+
+  .broadcasts__menu {
+    margin-bottom: 30px
+  }
+
+  .broadcasts__menu-name {
+    margin-bottom: 17px;
+  }
+
+  .broadcasts__name-select {
+    margin-bottom: 4px;
+    font-size: 12px;
+  }
+
+  .broadcasts-list__item {
+    min-width: 113px;
+  }
+
+  .broadcasts-list__img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .broadcasts-list__info-card {
+    min-height: 99px;
+    padding-top: 9px;
+    padding-left: 9px;
+    padding-right: 9px;
+    padding-bottom: 9px;
+  }
+
+  .broadcasts-list__text {
+    margin-bottom: 13px;
+    min-height: 52px;
+  }
+
+  .broadcasts-list__name {
+    margin-right: 1px;
+    margin-bottom: 5px;
+    font-size: 12px;
+    line-height: 12px;
+  }
+
+  .broadcasts-list__date {
+    display: block;
+    margin-bottom: 0;
+    font-size: 9px;
+    line-height: 9px;
+  }
+
+  .broadcasts-list__link {
+    font-size: 12px;
+    color: var(--color-purple);
+    background-image: url("../img/arrow-broadcasts-hover.svg");
+    background-size: 26px;
+    background-position: right 29%;
+  }
+
+  .broadcasts__archive-content {
+    display: flex;
+    flex-direction: column-reverse;
+    background-image: url("../img/mic-mb.png");
+    background-size: contain;
+  }
+
+  .archive-mobile {
+    padding-left: 0;
+  }
+
+  .broadcasts__archive-btn {
+    max-width: 110px;
+    padding: 6.5px 29px;
+    margin: 0;
+  }
+
+  .broadcasts__archive-text {
+    margin-bottom: 7px;
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .broadcasts__container::after {
+    bottom: 139px;
+  }
+
+  .guests__name {
+    margin-bottom: 11px;
+  }
+
+  .guests__subtitles {
+    margin-bottom: 3px;
+    font-size: 14px;
+  }
+
+  .guests__text {
+    margin-bottom: 27px;
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .ui-accordion .ui-accordion-header {
+    padding-top: 4px;
+    padding-bottom: 3px;
+    padding-right: 2px;
+  }
+
+  .ui-state-default:first-child {
+    border-top: 2px solid var(--color-gray);
+  }
+
+  .ui-state-default {
+    border-bottom: 2px solid var(--color-gray);
+  }
+
+  .ui-state-active {
+    border-bottom: 2px solid var(--color-purple-light);
+  }
+
+  .ui-state-active:first-child {
+    border-top: 2px solid var(--color-purple-light);
+  }
+
+  .guests__list {
+    margin-bottom: 31px;
+  }
+
+  .guests-list__item {
+    margin-bottom: -2px;
+  }
+
+  .guests-list__name {
+    padding-top: 10px;
+    font-size: 16px;
+  }
+
+  .ui-accordion .ui-accordion-content {
+    padding-top: 22px;
+    padding-bottom: 0;
+    margin-bottom: -12px;
+    padding-left: 0;
+  }
+
+  .ui-accordion {
+    padding-left: 0;
+  }
+
+  .guests-list__btn-img {
+    width: 26px;
+  }
+
+  .tabs-list__item {
+    margin-right: 30px;
+  }
+
+  .mb {
+    display: flex;
+  }
+
+  .tabs-list__btn {
+    max-width: 83px;
+    margin-bottom: 32px;
+    text-align: left;
+  }
+
+  .tabs-list__btn:not(:last-child) {
+    margin-bottom: 32px;
+    line-height: 14px;
+  }
+
+  .tabs-list__item:last-child {
+    margin-right: 30px;
+  }
+
+  .card-list {
+    padding-left: 3px;
+    margin-bottom: 20px;
+    gap: 27px;
+    height: 30px;
+  }
+
+  .guests__card-img {
+    margin-bottom: 5px;
+  }
+
+  .card-list__icon-link {
+    width: 30px;
+    height: 30px;
+  }
+
+  .guests__card-name {
+    margin-bottom: 6px;
+  }
+
+  .guests__card-text {
+    margin-bottom: 29px;
+    line-height: 29px;
+  }
+
+  .guests__card-btn {
+    padding: 7px 13.5px;
+  }
+
+  .tabs-btn-mb {
+    display: none;
+  }
+
+  .ui-widget .tabs-list__btn {
+    font-size: 14px;
+    line-height: 14px;
+  }
+
+  .playlists__container {
+    padding-top: 43px;
+    padding-bottom: 54px;
+  }
+
+  .playlists__select {
+    max-width: 730px;
+    margin-bottom: 27px;
+    margin-right: 0;
+  }
+
+  .playlists__select-name {
+    margin-bottom: 7px;
+  }
+
+  .playlists__select-info {
+    margin-bottom: 1px;
+    font-size: 12px;
+  }
+
+  .playlists__select-block {
+    min-width: 288px;
+    margin-right: -32px;
+    margin-bottom: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    transform: translate3d(0, 0, 10px);
+  }
+
+  .playlists__select-block::-webkit-scrollbar {
+    display: none;
+  }
+
+  .playlists__select-form {
+    min-width: 1596px;
+    max-height: 41px;
+    padding-left: 0;
+    padding-top: 0;
+    flex-wrap: nowrap;
+    flex-direction: inherit;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+  }
+
+  .select-form__label:not(:last-child) {
+    margin-bottom: 0;
+  }
+
+  .select-form__label {
+    height: 37px;
+    font-size: 16px;
+    padding-top: 3px;
+    margin-bottom: 0;
+    margin-right: 15px;
+  }
+
+  .wd-113 {
+    min-width: 113px;
+  }
+
+  .wd-256 {
+    min-width: 256px;
+  }
+
+  .select-form__name-genre {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 0;
+    border: 2px solid var(--color-purple);
+    border-radius: 77px;
+    color: var(--color-purple);
+    font-weight: 500;
+    line-height: 16px;
+  }
+
+  .select-form__input:checked+.select-form__name-genre {
+    color: var(--color-white);
+    background-color: var(--color-purple);
+  }
+
+  .select-form__name-genre::before,
+  .select-form__name-genre::after {
+    display: none;
+  }
+
+  .playlists__active-block {
+    margin-bottom: 32px;
+  }
+
+  .playlists__content-list {
+    gap: 30px;
+  }
+
+  .playlists-list__item {
+    min-width: 113px;
+    min-height: 150px;
+    flex-direction: column;
+  }
+
+  .playlists-list__item svg {
+    left: 30%;
+  }
+
+  .playlists-list__icon {
+    right: 0;
+  }
+
+  .playlists-list__img {
+    width: 100%;
+  }
+
+  .playlists-list__pic::before {
+    width: auto;
+    min-width: 150px;
+    height: 83%;
+  }
+
+  .playlists-list__info {
+    width: 100%;
+    min-width: 113px;
+    min-height: 46px;
+    padding-top: 10px;
+    padding-bottom: 7px;
+  }
+
+  .playlists-list__name {
+    margin-bottom: 6px;
+    font-size: 12px;
+    line-height: 10px;
+  }
+
+  .playlists__text-subtitles {
+    margin-bottom: 10px;
+  }
+
+  .playlists-list__subtitles {
+    font-size: 9px;
+  }
+
+  .playlists__info {
+    padding-top: 28px;
+    font-size: 12px;
+  }
+
+  .playlists__text {
+    margin-bottom: 5px;
+    line-height: 16px;
+  }
+
+  .playlists__text-subtitles {
+    padding-left: 0;
+    margin-bottom: 9px;
+  }
+
+  .sellbanner__container {
+    padding-top: 54px;
+  }
+
+  .sellbanner__img {
+    width: 101%;
+  }
+
+  .sellbanner__radio {
+    padding-top: 0;
+    padding-left: 3px;
+    margin-bottom: 26px;
+  }
+
+  .sellbanner__info::before {
+    margin-top: 36px;
+    max-width: 370px;
+    background-image: url("../img/wave-sellbanner-mb.png");
+  }
+
+  .sellbanner__name {
+    margin-bottom: 41px;
+    line-height: 24px;
+  }
+
+  .sellbanner__text {
+    margin-bottom: 11px;
+    font-size: 14px;
+    line-height: 22.11px;
+  }
+
+  .sellbanner__text:nth-child(3n) {
+    margin-bottom: 7px;
+  }
+
+  .sellbanner__price {
+    padding-top: 0;
+    margin-bottom: 16px;
+    font-size: 24px;
+  }
+
+  .sellbanner__btn {
+    min-width: 256px;
+    padding: 13px 15px;
+    font-size: 16px;
+    line-height: 19px;
+  }
+
+  .sellbanner__btn svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .about-us__container {
+    padding-top: 55px;
+    padding-bottom: 50px;
+  }
+
+  .about-us__name {
+    margin-bottom: 11px;
+    line-height: 24px;
+  }
+
+  .about-us__info {
+    padding-bottom: 0;
+    margin-bottom: 29px;
+  }
+
+  .about-us__subtitles {
+    width: 100%;
+    margin-bottom: 5px;
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .about-us__text {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .about-us__swiper-cards {
+    margin-right: -32px;
+    margin-bottom: 30px;
+  }
+
+  .swiper-slide {
+    width: 113px;
+  }
+
+  .about-slide__pic {
+    margin-bottom: 13px;
+  }
+
+  .about-us__slide-name {
+    width: 108px;
+    margin-bottom: 3px;
+    font-size: 14px;
+    line-height: 18.5px;
+  }
+
+  .about-us__slide-text {
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .js-validate-error-label {
+    top: 3px;
+    left: 24px;
+    font-size: 12px;
+  }
+
+  .about-us__form-textarea {
+    padding-top: 15px;
+    padding-left: 23px;
+    border-radius: 20px;
+  }
+
+  .about-us__form-textarea,
+  .about-us__form-name,
+  .about-us__form__email__area {
+    font-size: 16px;
+  }
+
+  .about-us__form-name {
+    height: 50px;
+    padding-left: 23px;
+  }
+
+  .about-us__form-btn {
+    padding: 15px 44px;
+    margin-bottom: 21px;
+    font-size: 16px;
+    line-height: 16px;
+  }
+
+  .about-us__form-able::before {
+    width: 13px;
+    height: 13px;
+  }
+
+  .about-us__form-able {
+    padding-left: 21px;
+    font-size: 9px;
+  }
+
+  .about-us__form-able::before {
+    top: -3px;
+  }
+
+  .footer__container {
+    display: block;
+    padding-top: 53px;
+    padding-bottom: 0;
+  }
+
+  .footer__first {
+    margin-bottom: 49px;
+  }
+
+  .footer__logo {
+    margin-bottom: 14px;
+  }
+
+  .footer__second {
+    margin-bottom: 30px;
+  }
+
+  .footer__nav {
+    display: block;
+    padding-top: 26px;
+    padding-left: 32px;
+    padding-right: 18px;
+    width: 100%;
+  }
+
+  .f-second-list__item:not(:last-child) {
+    margin-bottom: 17px;
+  }
+
+  .f-second-list__item:last-child {
+    margin-bottom: 17px;
+  }
+
+  .footer__second-list {
+    max-height: 213px;
+    column-gap: 0;
+  }
+
+  .f-second-list__link {
+    margin-bottom: 22px;
+    font-size: 12px;
+  }
+
+  /* hover off */
+
+  .broadcasts-list__item:hover .broadcasts-list__link {
+    color: var(--color-purple);
+    background-image: url("../img/arrow-broadcasts-hover.svg");
+  }
+
+  .podcasts-list__play-btn:hover path {
+    fill: var(--color-purple);
+  }
+
+  .podcasts-list__play-btn:hover circle {
+    stroke: var(--color-purple);
+  }
+}
+
+@media (max-width: 424px) {
+  .playlists-list__pic::before {
+    width: auto;
+    min-height: 113px;
+    min-width: 112px;
+    height: 75%;
+  }
+
+  .broadcasts__container::after {
+    bottom: 140px;
+  }
+
+  .sellbanner__name {
+    max-width: 253px;
+  }
+
+  .sellbanner__info::before {
+    margin-top: 58px;
+    max-width: 256px;
+    background-image: url("../img/wave-sellbanner-mb.png");
+  }
+
+  .footer__second {
+    margin-bottom: 9px;
+    height: 216px;
+    background: var(--color-black);
+  }
+
+  .footer__copyright {
+    padding-top: 21px;
+    background-image: url("../img/wave-footer-mb.png");
+  }
+
+  .footer__copyright-text {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 372px) {
+  .broadcasts__container::after {
+    bottom: 164px;
+  }
+}

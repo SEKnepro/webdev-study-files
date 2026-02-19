@@ -1,0 +1,50 @@
+SQL Schema:
+-- This SQL schema is designed for a cloud storage application. It includes tables for users, directories, and files.
+CREATE DATABASE IF NOT EXISTS cloud_storage;
+USE cloud_storage;
+
+-- Users table (updated with more constraints)
+CREATE TABLE IF NOT EXISTS users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    email VARCHAR(255) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    role ENUM('user', 'admin') NOT NULL DEFAULT 'user',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
+
+-- Directories table
+CREATE TABLE IF NOT EXISTS directories (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    directory_name VARCHAR(255) NOT NULL,
+    created_by INT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB;
+
+-- Files table (enhanced with owner and directory relationship)
+CREATE TABLE IF NOT EXISTS files (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    file_name VARCHAR(255) NOT NULL,
+    directory_id INT NULL,
+    owner_id INT NOT NULL,
+    file_path VARCHAR(512),
+    file_size BIGINT,
+    mime_type VARCHAR(100),
+    shared_users JSON DEFAULT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    FOREIGN KEY (directory_id) REFERENCES directories(id) ON DELETE SET NULL,
+    FOREIGN KEY (owner_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB;
+
+htaccess: 
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /cloud-app/cloud_storage/
+    
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ index.php [L]
+</IfModule>

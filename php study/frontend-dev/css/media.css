@@ -1,0 +1,91 @@
+@media (max-width: 1440px) {
+    .hero__content {
+        background-size: 40%;
+    }
+}
+
+@media (max-width: 1024px) {
+
+    .hero__content {
+        background: none;
+    }
+
+    .contact__number {
+        display: none;
+    }
+
+    .info__name {
+        font-size: 30px;
+    }
+
+    .info__text {
+        font-size: 16px;
+    }
+
+    .footer__link,
+    .footer__mail,
+    .footer__phone {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header__list {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .header__link {
+        font-size: 20px;
+    }
+
+    .hero__content {
+        padding-top: 150px;
+        padding-bottom: 150px;
+    }
+
+    .hero__name {
+        font-size: 60px;
+    }
+
+    .hero__text {
+        font-size: 20px;
+    }
+
+    .hero__btn {
+        padding: 15px 40px;
+        font-size: 16px;
+    }
+
+    .services__name {
+        margin-bottom: 50px;
+    }
+
+    .portfolio__item {
+        width: 100%;
+    }
+
+    .footer__container {
+        flex-wrap: wrap;
+        gap: 70px;
+    }
+
+    .footer__content {
+        max-width: 100%;
+    }
+
+    .footer__icon-list {
+        max-width: 280px;
+    }
+
+    .header__link:hover,
+    .footer__link:hover,
+    .footer__mail:hover,
+    .footer__phone:hover,
+    .contact__number:hover {
+        border-bottom: none;
+}
+
+
+}

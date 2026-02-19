@@ -1,0 +1,1 @@
+import{j as e}from"./index-Djdv0fSP.js";const s=()=>e.jsxs("div",{className:"page-wrapper",children:[e.jsx("h1",{children:"Home"}),e.jsx("p",{children:"Эта практическое задание поможет вам применить свои знания по оптимизации загрузки страницы"})]});export{s as HomePage,s as default};

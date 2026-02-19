@@ -1,0 +1,19 @@
+{
+    "name": "app/cloud-storage",
+    "description": "storage for files p by php",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Egor Subbotin",
+            "email": "gregory.mincraft@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}

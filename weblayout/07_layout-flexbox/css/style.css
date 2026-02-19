@@ -1,0 +1,256 @@
+@font-face {
+	font-family: 'Muller-Bold'; 
+	src: url(/fonts/MullerBold.woff2); 
+}
+
+@font-face {
+	font-family: 'Muller'; 
+	src: url(/fonts/MullerLight.woff2); 
+}
+
+@font-face {
+	font-family: 'Muller-Medium'; 
+	src: url(/fonts/MullerBold.woff2); 
+}
+
+@font-face {
+	font-family: 'Muller-Regular'; 
+	src: url(/fonts/MullerRegular.woff2); 
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+    min-width: 375px;
+    font-size: 16px;
+}
+
+img {
+    max-width: 100%;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.container {
+    max-width: 1168px;
+    margin-left: none;
+    margin-right: none;
+}    
+
+html {
+    font-family: Muller;
+}
+
+h2 {
+    margin-bottom: 25px;
+    margin-left: 44px;
+}
+
+/* header */
+.header{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 70px
+}
+.header-container {
+    display: flex;
+    align-items: center;
+    height: 114px;
+    text-decoration: none;
+}
+
+.logo-header {
+    margin-left: 45px;
+    margin-right: auto;
+    text-decoration: none;
+}
+
+.nav-list {
+    display: flex;
+}
+
+.nav {
+    display: flex;
+    height: 100%;
+    margin-right: auto;
+}
+
+.header_nav_btns1 {
+    margin-left: 45px;
+    margin-right: 0px;
+    text-decoration: none;
+}
+
+.nav-a {
+    text-decoration: none;
+}
+
+.header-nav {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.tel_header {
+    text-decoration: none;
+    color: #666666;
+    font-size: 20px;
+    font-family: 'Muller'; 
+    text-decoration: none;
+}
+
+.header_account_link {
+    margin-left: 551px;
+    color: black;
+    text-decoration: none;
+}
+
+/*.header-hr {
+    height: 50px; 
+    width: 1px;
+    margin-right: 57px;
+    color: #000;
+}*/
+
+.want-tour {
+    margin-right: 40px;
+}
+
+/* section offers */
+section:not(:last-child) {
+    margin-bottom: 70px;
+}
+.section_offers {
+    display: flex;
+    flex-grow: 2;
+    flex-direction: column;
+}
+
+.section_2 {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 45px;
+}
+
+.offers {
+    display: flex;
+    flex-direction: column;
+}
+
+.names-offers {
+    font-family: Muller-Bold;
+}
+
+.offer-1 {
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+
+.offer-2 {
+    display: flex;
+    flex-direction: column;    
+    padding: 40px;
+}
+
+.offer-3 {
+    display: flex;
+    flex-direction: column;   
+    justify-content: flex-end;
+    padding: 35px 40px;
+}
+
+.more {
+    text-decoration: none;
+}
+
+/* section about_us */
+.p_about {
+    width: 75%;
+    margin-left: 45px;
+}
+
+/* section services */
+.services {
+    display: flex;
+    flex-direction: column;
+}
+
+.services__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 45px;
+}
+
+.services-posters {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 40%;
+}
+ 
+/*.services-p {
+}
+
+.services-h3 {
+}
+
+.services-img-1 {
+}*/
+
+.services-link {
+    text-decoration: none;
+    color: #000;
+}
+
+/* section privilege */
+.privilege {
+    display: flex;
+    flex-direction: column;    
+}
+
+.privilege_ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-left: 45px;
+}
+
+.privilege_ul li {
+    flex-basis: 23%;
+}
+
+/* section placement */
+.placement {
+    display: flex;
+    flex-direction: column;
+}
+
+.placement_ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.placement_item {
+    flex-basis: 29%;
+}
+
+.placement_point {
+    margin-left: 45px;
+}
+
+.check_all {
+    text-decoration: none;
+}
+
+.point_hotel-name {
+    font-family: Muller-Bold;
+}
+

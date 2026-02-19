@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="img/logo.svg">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/media.css">
+  <script defer src="js/main.js"></script>
+  <title>skb. - Клиенты</title>
+</head>
+
+<body class="body">
+  <div class="popup confirm">
+    <div class="popup__window confirm__window">
+      <div class="confirm__container">
+        <div class=" popup__up-content confirm__up-content">
+          <h3 class="confirm__name">Удалить клиента</h3>
+          <button class="confirm__close-btn">
+            <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M16.2332 1.73333L15.2665 0.766664L8.49985 7.53336L1.73318 0.766696L0.766515 1.73336L7.53318 8.50003L0.766542 15.2667L1.73321 16.2333L8.49985 9.46669L15.2665 16.2334L16.2332 15.2667L9.46651 8.50003L16.2332 1.73333Z"
+                fill="#B0B0B0" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="popup__container confirm__container">
+        <p class="confirm__text">
+          Вы действительно хотите удалить данного клиента?
+        </p>
+        <div class="confirm__btns">
+          <button class="confirm__delete-btn">
+            Удалить</button>
+          <button class="confirm__cancel">Отмена</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="popup new-client">
+    <div class="popup__window">
+      <div class="popup__container">
+        <div class="popup__up-content">
+          <h3 class="new-client__name"></h3>
+          <p class="new-client__id">ID:
+            <span class="new-client__id-number"></span>
+          </p>
+          <button class="new-client__close-btn">
+            <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M16.2332 1.73333L15.2665 0.766664L8.49985 7.53336L1.73318 0.766696L0.766515 1.73336L7.53318 8.50003L0.766542 15.2667L1.73321 16.2333L8.49985 9.46669L15.2665 16.2334L16.2332 15.2667L9.46651 8.50003L16.2332 1.73333Z"
+                fill="#B0B0B0" />
+            </svg>
+          </button>
+        </div>
+        <form class="new-client__form form" action="">
+          <div class="form__action-block">
+            <label class="form__placeholder" for="surname">Фамилия<span class="form__subtitle">*</span></label>
+            <input class="form__input" type="text" id="surname" name="surname" required>
+          </div>
+          <div class="form__action-block">
+            <label class="form__placeholder" for="name">Имя<span class="form__subtitle">*</span></label>
+            <input class="form__input" type="text" id="name" name="name">
+          </div>
+          <div class="form__action-block">
+            <label class="form__placeholder" for="middlename">Отчество</label>
+            <input class="form__input" type="text" name="middlename" id="middlename">
+          </div>
+        </form>
+      </div>
+      <div class="new-client__add-contact">
+        <ul class="new-client__contact-list">
+        </ul>
+        <button class="new-client__btn">
+          Добавить контакт</button>
+      </div>
+      <div class="popup__container">
+        <div class="popup__error-messages error-messages"></div>
+        <div class="new-client__btns">
+          <button class="new-client__save-btn">
+            Сохранить</button>
+          <button class="new-client__remove"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <header class="header">
+    <div class="container header__container">
+      <div class="header__block-link">
+        <a class="header__link" href="#" target="_self">
+          <picture>
+            <source media="(max-width: 767px)" srcset="img/logo-mb.svg">
+            <img class="header__logo" src="img/logo.svg" alt="Логотип skb.">
+          </picture>
+        </a>
+      </div>
+      <div class="header__block-search">
+        <form class="header__form" action="">
+          <input class="header__input" type="text" placeholder="Введите запрос">
+        </form>
+      </div>
+    </div>
+  </header>
+  <section class="clients">
+    <div class="container clients__container">
+      <h2 class="clients__name">Клиенты</h2>
+      <div class="clients__table-block">
+        <table class="clients__table table">
+          <thead class="table__head table-head">
+            <tr class="table-head__tr">
+              <th class="table-head__id table-head__name click-sort" data-column="id" scope="col">ID <span
+                  class="sort-icon"></span></th>
+              <th class="table-head__fio table-head__name click-sort" data-column="fio" scope="col">Фамилия Имя Отчество
+                <span class="sort-icon">А-Я</span></th>
+              <th class="table-head__date-created table-head__name click-sort" data-column="createdAt" scope="col">Дата
+                и время создания <span class="sort-icon"></span></th>
+              <th class="table-head__date-changes table-head__name click-sort" data-column="updatedAt" scope="col">
+                Последние изменения <span class="sort-icon"></span></th>
+              <th class="table-head__contacts table-head__name" scope="col">Контакты</th>
+              <th class="table-head__delete table-head__name" scope="col">Действия</th>
+            </tr>
+          </thead>
+          <tbody class="table__body">
+          </tbody>
+        </table>
+      </div>
+      <div class="clients__btn-block">
+        <button class="clients__btn">
+          <svg width="23" height="16" viewBox="0 0 23 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M14.5 8C16.71 8 18.5 6.21 18.5 4C18.5 1.79 16.71 0 14.5 0C12.29 0 10.5 1.79 10.5 4C10.5 6.21 12.29 8 14.5 8ZM5.5 6V3H3.5V6H0.5V8H3.5V11H5.5V8H8.5V6H5.5ZM14.5 10C11.83 10 6.5 11.34 6.5 14V16H22.5V14C22.5 11.34 17.17 10 14.5 10Z"
+              fill="#9873FF" />
+          </svg>
+          Добавить клиента
+        </button>
+      </div>
+    </div>
+  </section>
+</body>
+
+</html>

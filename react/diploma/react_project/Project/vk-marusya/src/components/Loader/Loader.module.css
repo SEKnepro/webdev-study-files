@@ -1,0 +1,8 @@
+.loader {
+    display: flex;
+    padding: 100px;
+    max-width: 100%;
+    min-height: 100%;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,25 @@
+.product-card {
+  display: flex;
+  width: calc(25% - 46px);
+  max-width: 100%;
+  flex-direction: column;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-image {
+  width: 100%;
+  object-fit: cover;
+  margin-bottom: 8px;
+  border-radius: 8px;
+}
+
+.product-title {
+  margin: 0;
+  font-size: 12px;
+}
